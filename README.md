@@ -9,7 +9,7 @@ The modes have equal Markovian loss and known, nonzero self-Kerr. The encoder us
 | Total loss count | $`4(r+1)`$ |
 | Total loss count and which mode lost the photon | $`2(r+1)`$ |
 
-The recovery encodes into an even–odd pair of binomial number distributions whose moments match. With a mode label, consecutive occupations suffice. With only the count, spacing the occupied numbers by two creates a parity syndrome that distinguishes the two modes without resolving the logical state. A syndrome-dependent isometry recovers the qubit. The converse proves that no degenerate code can fit the required independent error images below the photon threshold.
+The encoder uses an even–odd pair of binomial number distributions whose moments match. With a mode label, consecutive occupations suffice. With only the count, spacing the occupied numbers by two creates a parity syndrome that distinguishes the two modes without resolving the logical state. A syndrome-dependent isometry recovers the qubit. The converse proves that no degenerate code can fit the required independent error images below the photon threshold.
 
 ## Science
 
