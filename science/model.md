@@ -6,13 +6,13 @@ For occupation operators $`n_i=a_i^\dagger a_i`$, the Hamiltonian and jump
 operators are
 
 ```math
-H=\frac{1}{2}\sum_{i=1}^2 K_i n_i(n_i-1),
+H=\frac{1}{2}\sum_{i=1}^2 \chi_i n_i(n_i-1),
 \qquad
 L_i=\sqrt{\kappa}\,a_i .
 ```
 
 Use units with $`\hbar=1`$. The baths are independent and initially in vacuum.
-The common loss rate $`\kappa>0`$ and Kerr rates $`K_i\ne0`$ are fixed and
+The common loss rate $`\kappa>0`$ and Kerr rates $`\chi_i\ne0`$ are fixed and
 known. A known term linear in either occupation adds a deterministic drift
 and a scalar jump phase. The Hamiltonian acts throughout a hold of duration
 $`T`$ without intermediate control. Encoding and endpoint recovery can use
@@ -44,7 +44,7 @@ $`e^{iH_{N-1}T}`$, its Kraus density is represented by the operator
 ```math
 J_i(t)=\sqrt{\kappa}\,
  e^{-\kappa[(N-1)T+t]/2}
- a_i e^{-iK_i(n_i-1)t},
+ a_i e^{-i\chi_i(n_i-1)t},
 \qquad 0\le t\le T.
 ```
 
@@ -66,7 +66,7 @@ one-loss channel without the rail label is
 \mathcal C_1(\rho)=\frac{1}{N}\sum_{i=1}^{2}
  \int_0^1 w_h(u)\, A_i(u)\rho A_i(u)^\dagger\,du,
 \qquad
-A_i(u)=a_i e^{-i K_i T(n_i-1)u}.
+A_i(u)=a_i e^{-i \chi_i T(n_i-1)u}.
 ```
 
 In the rail-labelled case the two terms are placed in orthogonal classical
@@ -92,8 +92,9 @@ isometry specifies a finite-dimensional recovery and does not estimate
 the time. The result does not charge physical gate duration or
 imperfections in the number measurement.
 
-The no-loss sector has deterministic Kerr evolution and scalar loss
-attenuation, so it can be recovered without conditional error.
+For an isometric code, the no-loss sector can be recovered without
+conditional error by reversing the deterministic Kerr evolution and
+decoding. Its loss attenuation is a scalar on the fixed-number sector.
 For every input, the total count of losses is binomial with parameters
 $`N`$ and $`1-e^{-\kappa T}`$. Indeed the total rate in sector $`m`$ is
 $`\kappa m`$, yielding the same pure-death process as independent

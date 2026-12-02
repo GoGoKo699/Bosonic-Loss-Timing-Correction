@@ -1,0 +1,20 @@
+# Bosonic Loss Timing Correction
+
+> Sharp photon thresholds for conditional one-loss recovery in an undriven two-mode Kerr memory.
+
+## Read
+
+- [Overview](README.md): headline, operating assumptions and project routes.
+- [Scientific map](science/README.md): model, proof and finite-time applications in order.
+- [Model and one-loss instrument](science/model.md): input sector, jump trajectories, records, normalization, and conditional infidelity.
+- [Exact photon thresholds](science/photon_threshold.md): arbitrary CPTP converse, the two rail records, and attaining fixed-number binomial codes.
+- [Finite-time and all-attempt accounting](science/finite_time.md): fixed-encoding recovery, crossover, and a two-loss example.
+- [Related work](references/RELATED_WORK.md): inherited binomial encoding, Kerr dephasing, and competing access models.
+
+## Learn and verify
+
+- [Binomial-code bridge](learning/BINOMIAL_CODE_BRIDGE.md): Michael et al. to this project's noise model and proof.
+- [30 milestones](learning/MILESTONES.md): the project learning route.
+- [Verification](verification/README.md): dependencies, command and interpretation of checks.
+
+The principal guarantee is for the exactly-one-loss branch and fixed photon number with both Kerr slopes nonzero. The environment gives no jump time. Branch-conditioned entanglement infidelity, flagged erasures and all-attempt infidelity answer different resource questions.
