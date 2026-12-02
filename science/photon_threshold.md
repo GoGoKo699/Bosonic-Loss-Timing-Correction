@@ -85,21 +85,21 @@ We show that the matrix $`c`$ has rank $`2(r+1)`$. If it were singular, some non
 ```math
 (Bu)_x=\sqrt{x+1}\,p(x+1)u_{x+1}
        +\sqrt{N-x}\,q(N-x)u_x,
-\qquad 0\le x<N.
+\qquad 0\le x\lt N.
 ```
 
 If $`p`$ is nonzero, at least $`N-r`$ rows have a nonzero coefficient at $`x+1`$. These rows are linearly independent because their last nonzero columns are distinct. If $`p=0`$, the nonzero $`q`$ gives the same rank bound using the $`x`$ column. Thus $`m=\dim\ker B\le r+1`$.
 
 Every row with two nonzero coefficients links adjacent input positions and determines their ratio. A row with a single nonzero coefficient sets that position to zero. Along an interval of linked positions, one forced zero kills the entire interval. Otherwise the interval has a one-dimensional solution space and every entry on its support is nonzero. The remaining $`m`$ intervals give an orthonormal basis $`v_1,\ldots,v_m`$ of $`\ker B`$, ordered by occupation and with disjoint supports.
 
-For $`0\le k<m`$, the compression of $`n_1^k`$ to this kernel is diagonal in that basis, with entries $`\langle v_j,n_1^k v_j\rangle`$. The matrix of these entries for the indicated powers is invertible. Its determinant equals
+For $`0\le k\lt m`$, the compression of $`n_1^k`$ to this kernel is diagonal in that basis, with entries $`\langle v_j,n_1^k v_j\rangle`$. The matrix of these entries for the indicated powers is invertible. Its determinant equals
 
 ```math
 \det\bigl[\mathbb E(X_j^k)\bigr]_{k=0,\ldots,m-1;\ j=1,\ldots,m}
-=\mathbb E\!\left[\prod_{i<j}(X_j-X_i)\right]>0,
+=\mathbb E\!\left[\prod_{i\lt j}(X_j-X_i)\right]\gt 0,
 ```
 
-where the $`X_j`$ are independent occupations drawn from the corresponding $`|v_j|^2`$ distributions. This uses multilinearity and the Vandermonde formula. The ordered supports give $`X_i<X_j`$ for $`i<j`$ in every draw. The projection on any one interval vector is therefore the compression to $`\ker B`$ of a polynomial of degree at most $`m-1\le r`$. Its compression to the code lying in $`\ker B`$ must be scalar by the moment conditions. Its rank is at most one, so the scalar on a rank-two subspace must be zero. This is impossible for every interval vector because their projectors sum to the kernel identity. This argument excludes a singular error Gram matrix without assuming a nondegenerate code.
+where the $`X_j`$ are independent occupations drawn from the corresponding $`|v_j|^2`$ distributions. This uses multilinearity and the Vandermonde formula. The ordered supports give $`X_i\lt X_j`$ for $`i\lt j`$ in every draw. The projection on any one interval vector is therefore the compression to $`\ker B`$ of a polynomial of degree at most $`m-1\le r`$. Its compression to the code lying in $`\ker B`$ must be scalar by the moment conditions. Its rank is at most one, so the scalar on a rank-two subspace must be zero. This is impossible for every interval vector because their projectors sum to the kernel identity. This argument excludes a singular error Gram matrix without assuming a nondegenerate code.
 
 The full-rank error Gram matrix provides $`2(r+1)`$ orthogonal two-dimensional error images after diagonalization. They must all fit in $`\mathcal H_{N-1}`$, whose dimension is $`N`$. Hence $`N\ge 4(r+1)`$.
 

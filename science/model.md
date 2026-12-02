@@ -12,7 +12,7 @@ L_i=\sqrt{\kappa}\,a_i .
 ```
 
 Use units with $`\hbar=1`$. The baths are independent and initially in vacuum.
-The common loss rate $`\kappa>0`$ and Kerr rates $`\chi_i\ne0`$ are fixed and
+The common loss rate $`\kappa\gt 0`$ and Kerr rates $`\chi_i\ne0`$ are fixed and
 known. A known term linear in either occupation adds a deterministic drift
 and a scalar jump phase. The Hamiltonian acts throughout a hold of duration
 $`T`$ without intermediate control. Encoding and endpoint recovery can use
@@ -76,7 +76,7 @@ general code. The flag does not give the decoder the time of an event.
 
 ## Error and resources
 
-For each fixed $`N\ge1`$ and $`T>0`$, optimize over all quantum channels that
+For each fixed $`N\ge1`$ and $`T\gt 0`$, optimize over all quantum channels that
 encode into the $`N`$-photon sector and all trace-preserving endpoint
 decoders on the permitted output. Define the conditional error by
 $`1-F_e`$, where $`F_e`$ is the overlap with a maximally entangled logical

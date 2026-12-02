@@ -56,10 +56,10 @@ Each entry below is the normalized survivor state after applying the indicated l
 | 1 | $`\lvert3,0\rangle`$ | $`\lvert1,2\rangle`$ | Odd |
 | 2 | $`\lvert0,3\rangle`$ | $`\lvert2,1\rangle`$ | Even |
 
-Parity identifies the lost mode without revealing the logical state. Measuring the full occupation separately would distinguish the two logical states and destroy their coherence. The four-dimensional survivor sector holds a pair of logical states for each parity. In one rail the physical phases of the two words differ by $`2\chi_i t`$. Under uniform jump timing with equal Kerr coefficients $`\chi_1=\chi_2=\chi`$, averaging gives coherence magnitude $`\lvert\operatorname{sinc}(\chi T)\rvert`$, where $`\operatorname{sinc}(z)=\sin(z)/z`$. The decoder can undo the known phase of the average. The conditional entanglement infidelity of this code is then
+Parity identifies the lost mode without revealing the logical state. Measuring the full occupation separately would distinguish the two logical states and destroy their coherence. The four-dimensional survivor sector holds a pair of logical states for each parity. In one rail the physical phases of the two words differ by $`2\chi_i t`$. Under uniform jump timing with equal Kerr coefficients $`\chi_1=\chi_2=\chi`$, averaging gives coherence magnitude $`\lvert\mathrm{sinc}(\chi T)\rvert`$, where $`\mathrm{sinc}(z)=\sin(z)/z`$. The decoder can undo the known phase of the average. The conditional entanglement infidelity of this code is then
 
 ```math
-\frac{1-\lvert\operatorname{sinc}(\chi T)\rvert}{2}
+\frac{1-\lvert\mathrm{sinc}(\chi T)\rvert}{2}
 =\frac{(\chi T)^2}{12}+O((\chi T)^4).
 ```
 

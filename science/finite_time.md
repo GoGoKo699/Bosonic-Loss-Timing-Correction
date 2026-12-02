@@ -11,7 +11,7 @@ Let $`h=\kappa T`$, $`\delta_i=\chi_iT`$, and $`N=4q`$ with $`q\geq1`$. The two 
 =\frac{h\bigl(1-e^{-h-iv}\bigr)}{(1-e^{-h})(h+iv)}.
 ```
 
-At $`h=0`$ the continuous extension is $`\Phi_0(v)=e^{-iv/2}\operatorname{sinc}(v/2)`$, with $`\operatorname{sinc}(x)=\sin(x)/x`$. The extension is a limit of the conditional channel. The unconditioned probability of one loss is zero at $`h=0`$.
+At $`h=0`$ the continuous extension is $`\Phi_0(v)=e^{-iv/2}\mathrm{sinc}(v/2)`$, with $`\mathrm{sinc}(x)=\sin(x)/x`$. The extension is a limit of the conditional channel. The unconditioned probability of one loss is zero at $`h=0`$.
 
 The parity of the final first-mode occupation distinguishes the two loss modes because the initial first-mode occupation is even. This syndrome can be extracted coherently or measured without resolving the occupation. In each parity sector the recovered system still has two disjoint subspaces corresponding to the two logical supports. The probability of each loss mode, conditional on one loss, is $`1/2`$ for all encoded inputs. This follows from the common mean $`N/2`$ in each mode and the disjoint logical supports.
 
@@ -50,7 +50,7 @@ M=\frac14\begin{pmatrix}
 \end{pmatrix}.
 ```
 
-For a two-by-two matrix, $`\lVert M\rVert_1^2=\lVert M\rVert_{\mathrm F}^2+2|\det M|`$. In the uniform time limit, the row and column phase factors cancel from the singular values. Write $`s=\operatorname{sinc}(\delta)`$ and $`t=\operatorname{sinc}(3\delta)`$. Near zero the real matrix has nonnegative determinant, and $`\lVert M\rVert_1^2=(21s^2+t^2-6st)/16`$. The two fixed-code infidelities are
+For a two-by-two matrix, $`\lVert M\rVert_1^2=\lVert M\rVert_{\mathrm F}^2+2|\det M|`$. In the uniform time limit, the row and column phase factors cancel from the singular values. Write $`s=\mathrm{sinc}(\delta)`$ and $`t=\mathrm{sinc}(3\delta)`$. Near zero the real matrix has nonnegative determinant, and $`\lVert M\rVert_1^2=(21s^2+t^2-6st)/16`$. The two fixed-code infidelities are
 
 ```math
 \begin{aligned}
